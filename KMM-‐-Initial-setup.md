@@ -4,7 +4,6 @@
 
 ### `Install kdoctor`
 * It is a plugin from jetbrains that helps us to know what all the plugins needed for the project
-```
-brew install doctor
-```
+* Check the [GitHub link](https://github.com/Kotlin/kdoctor)
+* Brew command to install the doctor: ```brew install doctor```
 
