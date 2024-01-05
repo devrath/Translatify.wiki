@@ -6,4 +6,4 @@
 * It is a plugin from jetbrains that helps us to know what all the plugins needed for the project
 * Check the [GitHub link](https://github.com/Kotlin/kdoctor)
 * Brew command to install the doctor: ```brew install doctor```
-
+* Check which tools are missing to create a `KMM` project by running ht command: ```kdoctor```
