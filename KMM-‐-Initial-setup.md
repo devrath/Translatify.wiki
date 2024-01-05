@@ -7,6 +7,4 @@
 * Check the [GitHub link](https://github.com/Kotlin/kdoctor)
 * Brew command to install the doctor: ```brew install doctor```
 * Check which tools are missing to create a `KMM` project by running ht command: ```kdoctor```
-
-### `Install Ruby`
-* Use the brew command to install ruby ```brew install ruby@2.7```
+* Install any software if any are missing.
